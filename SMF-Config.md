@@ -33,6 +33,11 @@ It only serves as a Intranet in the UPF topology.
 | an_ip                 | The IPv4 address of RAN                                                            |
 | node_id               | The PFCP IPv4 address for UPF                                                      |
 | up_resource_ip        | The user plane IPv4 address for UPF                                                |
+
+***Note:  
+up_resource_ip serves as default user plane IP for the UPF.  
+In this version, UPF will determine its user plane IP by itself.  
+So setting up_resource_ip in SMF config won't affect real config in user plane.***
 # AMF Config
 To understand whole PDU session config, we must take a step forward to understand the AMF config.
 
