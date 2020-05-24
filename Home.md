@@ -1,7 +1,7 @@
 Welcome to the free5gc wiki!
 
 For installation, please check:
-- [Pre-request](Request.md)
+- [Pre-request](./Request.md)
 - [Installation](Installation.md)
 
 For how to configure, check on:
