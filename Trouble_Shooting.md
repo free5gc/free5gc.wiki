@@ -1,0 +1,17 @@
+## Trouble Shooting
+
+1. `ERROR: [SCTP] Failed to connect given AMF    N3IWF=NGAP`
+
+    This error occured when N3IWF was started before AMF finishing initialization. This error usually appears when you run the TestNon3GPP in the first time.
+
+    Rerun the test should be fine. If it still not be solved, larger the sleeping time in line 110 of `test.sh`.
+
+2. TestNon3GPP will modify the `config/amfcfg.conf`. So, if you had killed the TestNon3GPP test before it finished, you might need to copy `config/amfcfg.conf.bak` back to `config/amfcfg.conf` to let other tests pass.
+
+    `cp config/amfcfg.conf.bak config/amfcfg.conf`
+
+3. If you meet any problems about https or mogodb, it maybe couse our new version from v3.0.1 to v3.0.2 has change http to H2C verion. Try the command below.
+
+    `mongo --eval "db.NfProfile.drop()" free5gc`
+
+
