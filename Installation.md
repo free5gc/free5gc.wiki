@@ -59,10 +59,18 @@
     cd $GOPATH/src
     git clone https://github.com/free5gc/free5gc.git
     cd free5gc
-    git submodule update --init
+    git submodule update --init --jobs `nproc`
+    ```
+    (Optional) If you want to use the nightly version, runs:
+    ```
+    cd $GOPATH/src/free5gc
+    git checkout master
+    git submodule sync
+    git submodule update --init --jobs `nproc`
+    git submodule foreach git checkout master
+    git submodule foreach git pull --jobs `nproc`
     ```
 
-    **In step 2, the folder name should remain free5gc. Please do not modify it or the compilation would fail.**
 2. Run the script to install dependent packages
     ```bash
     cd $GOPATH/src/free5gc
@@ -71,6 +79,7 @@
     
     Please ignore error messages during the package dependencies installation process.
     ```
+    **In step 2, the folder name should remain free5gc. Please do not modify it or the compilation would fail.**
 
 3. Compile network function services in `$GOPATH/src/free5gc` individually, e.g. AMF (redo this step for each NF), or
     ```bash
