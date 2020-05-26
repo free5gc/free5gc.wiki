@@ -10,6 +10,7 @@
     + (openapi) Add Convert to convert interface
     + (all) support h2c mode for SBI, use h2c as default mode
     + (openapi) add serialize deserialize function
+    + (infra) Add compose repository
 + bugfix:
     + (smf) fix duplicated pdu session handling in SMF
     + (nrf) fix subscribe time decode issue
