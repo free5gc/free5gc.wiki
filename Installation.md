@@ -49,7 +49,8 @@
 4. Network Setting
     ```bash
     sudo sysctl -w net.ipv4.ip_forward=1
-    sudo iptables -t nat -A POSTROUTING -o ${DN_INTERFACE} -j MASQUERADE
+    sudo iptables -t nat -A POSTROUTING -o <dn_interface> -j MASQUERADE
+    sudo systemctl stop ufw
     ```
 
 ### B. Install Control Plane Entities
