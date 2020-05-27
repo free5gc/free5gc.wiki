@@ -28,7 +28,6 @@
             echo 'export GOPATH=$HOME/go' >> ~/.bashrc
             echo 'export GOROOT=/usr/local/go' >> ~/.bashrc
             echo 'export PATH=$PATH:$GOPATH/bin:$GOROOT/bin' >> ~/.bashrc
-            echo 'export GO111MODULE=off' >> ~/.bashrc
             source ~/.bashrc
             ```
 
