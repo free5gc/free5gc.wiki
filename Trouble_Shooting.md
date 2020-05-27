@@ -25,3 +25,17 @@
     cd lib/libgtp5gnl/tools
     sudo ./gtp5g-link del {Dev-Name}
     ```
+
+6. Decode HTTP/2 packet in Wireshark
+    
+    a. Run Network Function<br/>
+        Check has XXFsslkey.log
+
+    b. Edit >> Preference >> Protocols >> SSL (TLS)<br/>
+        ![](https://i.imgur.com/dzzMib5.png)
+
+    c. Add keylog<br/>
+        ![](https://i.imgur.com/gV7x5QU.png)
+
+    d. Filter http2<br/>
+        ![](https://i.imgur.com/ctBIYQy.png)
