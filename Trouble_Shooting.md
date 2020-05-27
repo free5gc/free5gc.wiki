@@ -14,4 +14,14 @@
 
     `mongo --eval "db.NfProfile.drop()" free5gc`
 
+4. Remove POSIX message queues (UPF)
+    ```bash
+    ls /dev/mqueue/
+    rm /dev/mqueue/*
+    ```
 
+5. Remove gtp devices (using tools in libgtp5gnl) (UPF)
+    ```bash
+    cd lib/libgtp5gnl/tools
+    sudo ./gtp5g-link del {Dev-Name}
+    ```
