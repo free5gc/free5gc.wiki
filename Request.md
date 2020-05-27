@@ -1,4 +1,4 @@
-## Minimum Requirement
+## Recommended Requirement
 - Software
     - OS: Ubuntu 18.04 or later versions
     - gcc 7.3.0
@@ -6,7 +6,7 @@
     - QEMU emulator 2.11.1
     - kernel version 5.0.0-23-generic (MUST for UPF)
     
-**Note: Please use Ubuntu 18.04 or later versions and go 1.12.9 linux/amd64** 
+**Note: Please use Ubuntu 18.04 and kernel version 5.0.0-23-generic** 
 
 
 You can use `go version` to check your current Go version.
