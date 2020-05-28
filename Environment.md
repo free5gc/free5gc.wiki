@@ -1,4 +1,4 @@
-## Recommended Requirement
+## Recommended Environment
 - Software
     - OS: Ubuntu 18.04 or later versions
     - gcc 7.3.0
