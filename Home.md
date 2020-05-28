@@ -1,7 +1,7 @@
 Welcome to the free5gc wiki!
 
 For installation, please check:
-- [Pre-Request](Request)
+- [Environment](Environment)
 - [Installation](Installation)
 
 For how to configure, check on:
