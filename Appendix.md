@@ -15,10 +15,10 @@ Password: free5gc
 **Note: You can add the subscribers here too**
 
 ## Appendix B: Orchestrator
-Please refer to [here](https://github.com/free5gmano)
+Please refer to [free5gmano](https://github.com/free5gmano)
 
 ## Appendix C: IPTV
-Please refer to [here](https://github.com/free5gc/IPTV)
+Please refer to [free5GC/IPTV](https://github.com/free5gc/IPTV)
 
 ## Appendix D: System Environment Cleaning
 The below commands may be helpful for development purposes.
