@@ -35,18 +35,18 @@ sudo ./gtp5g-link del {Dev-Name}
 
 #### 6. Decode HTTP/2 packet in Wireshark
     
-a. Run Network Function
+1. Run Network Function
+
+    Check has XXFsslkey.log
+
+2. Edit >> Preference >> Protocols >> SSL (TLS)
     
-Check has XXFsslkey.log
+    ![](https://i.imgur.com/dzzMib5.png)
 
-b. Edit >> Preference >> Protocols >> SSL (TLS)
-    
-![](https://i.imgur.com/dzzMib5.png)
+3. Add keylog
 
-c. Add keylog
+    ![](https://i.imgur.com/gV7x5QU.png)
 
-![](https://i.imgur.com/gV7x5QU.png)
+4. Filter http2
 
-d. Filter http2
-
-![](https://i.imgur.com/ctBIYQy.png)
+    ![](https://i.imgur.com/ctBIYQy.png)
