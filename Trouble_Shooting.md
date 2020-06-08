@@ -1,41 +1,52 @@
 ## Trouble Shooting
 
-1. `ERROR: [SCTP] Failed to connect given AMF    N3IWF=NGAP`
+#### 1. `ERROR: [SCTP] Failed to connect given AMF    N3IWF=NGAP`
 
-    This error occured when N3IWF was started before AMF finishing initialization. This error usually appears when you run the TestNon3GPP in the first time.
+This error occured when N3IWF was started before AMF finishing initialization. This error usually appears when you run the TestNon3GPP in the first time.
 
-    Rerun the test should be fine. If it still not be solved, larger the sleeping time in line 110 of `test.sh`.
+Rerun the test should be fine. If it still not be solved, larger the sleeping time in line 110 of `test.sh`.
 
-2. TestNon3GPP will modify the `config/amfcfg.conf`. So, if you had killed the TestNon3GPP test before it finished, you might need to copy `config/amfcfg.conf.bak` back to `config/amfcfg.conf` to let other tests pass.
+#### 2. TestNon3GPP
 
-    `cp config/amfcfg.conf.bak config/amfcfg.conf`
+TestNon3GPP will modify the `config/amfcfg.conf`. So, if you had killed the TestNon3GPP test before it finished, you might need to copy `config/amfcfg.conf.bak` back to `config/amfcfg.conf` to let other tests pass.
 
-3. If you meet any problems about https or mogodb, it maybe couse our new version from v3.0.1 to v3.0.2 has change http to H2C verion. Try the command below.
+`cp config/amfcfg.conf.bak config/amfcfg.conf`
 
-    `mongo --eval "db.NfProfile.drop()" free5gc`
+#### 3. DB on TLS to H2C
 
-4. Remove POSIX message queues (UPF)
-    ```bash
-    ls /dev/mqueue/
-    rm /dev/mqueue/*
-    ```
+If you meet any problems about https or mogodb, it maybe couse our new version from v3.0.1 to v3.0.2 has change http to H2C verion. Try the command below.
 
-5. Remove gtp devices (using tools in libgtp5gnl) (UPF)
-    ```bash
-    cd lib/libgtp5gnl/tools
-    sudo ./gtp5g-link del {Dev-Name}
-    ```
+`mongo --eval "db.NfProfile.drop()" free5gc`
 
-6. Decode HTTP/2 packet in Wireshark
+#### 4. `MQCreate() Error creating message queue: Too many open files UPF=Util` (UPF)
+
+Remove POSIX message queues
+
+```bash
+ls /dev/mqueue/
+rm /dev/mqueue/*
+```
+
+#### 5. Remove gtp devices (using tools in libgtp5gnl) (UPF)
+```bash
+cd lib/libgtp5gnl/tools
+sudo ./gtp5g-link del {Dev-Name}
+```
+
+#### 6. Decode HTTP/2 packet in Wireshark
     
-    a. Run Network Function<br/>
-        Check has XXFsslkey.log
+a. Run Network Function
+    
+Check has XXFsslkey.log
 
-    b. Edit >> Preference >> Protocols >> SSL (TLS)<br/>
-        ![](https://i.imgur.com/dzzMib5.png)
+b. Edit >> Preference >> Protocols >> SSL (TLS)
+    
+![](https://i.imgur.com/dzzMib5.png)
 
-    c. Add keylog<br/>
-        ![](https://i.imgur.com/gV7x5QU.png)
+c. Add keylog
 
-    d. Filter http2<br/>
-        ![](https://i.imgur.com/ctBIYQy.png)
+![](https://i.imgur.com/gV7x5QU.png)
+
+d. Filter http2
+
+![](https://i.imgur.com/ctBIYQy.png)
