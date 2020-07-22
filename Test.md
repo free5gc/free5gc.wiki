@@ -1,12 +1,12 @@
 ## Test
 Start Wireshark to capture any interface with `pfcp||icmp||gtp` filter and run the tests below to simulate the procedures:
 ```bash
-cd $GOPATH/src/free5gc
+cd ~/free5gc
 chmod +x ./test.sh
 ```
 a. TestRegistration
 ```bash
-(In directory: $GOPATH/src/free5gc)
+(In directory: ~/free5gc)
 ./test.sh TestRegistration
 ```
 b. TestServiceRequest
