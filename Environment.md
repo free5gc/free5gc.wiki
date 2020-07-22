@@ -2,7 +2,7 @@
 - Software
     - OS: Ubuntu 18.04 or later versions
     - gcc 7.3.0
-    - Go 1.12.9 linux/amd64
+    - Go 1.14.4 linux/amd64
     - QEMU emulator 2.11.1
     - kernel version 5.0.0-23-generic (MUST for UPF)
     
