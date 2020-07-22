@@ -14,16 +14,16 @@
     * If another version of Go is installed
         - Please remove the previous Go version
             - ```sudo rm -rf /usr/local/go```
-        - Install Go 1.12.9
+        - Install Go 1.14.4
             ```bash
-            wget https://dl.google.com/go/go1.12.9.linux-amd64.tar.gz
-            sudo tar -C /usr/local -zxvf go1.12.9.linux-amd64.tar.gz
+            wget https://dl.google.com/go/go1.14.4.linux-amd64.tar.gz
+            sudo tar -C /usr/local -zxvf go1.14.4.linux-amd64.tar.gz
             ```
     * Clean installation
-        - Install Go 1.12.9
+        - Install Go 1.14.4
              ```bash
-            wget https://dl.google.com/go/go1.12.9.linux-amd64.tar.gz
-            sudo tar -C /usr/local -zxvf go1.12.9.linux-amd64.tar.gz
+            wget https://dl.google.com/go/go1.14.4.linux-amd64.tar.gz
+            sudo tar -C /usr/local -zxvf go1.14.4.linux-amd64.tar.gz
             mkdir -p ~/go/{bin,pkg,src}
             echo 'export GOPATH=$HOME/go' >> ~/.bashrc
             echo 'export GOROOT=/usr/local/go' >> ~/.bashrc
@@ -54,16 +54,16 @@
 
 ### B. Install Control Plane Entities
     
-1. Clone free5GC project in `$GOPATH/src`
+1. Clone free5GC project
     ```bash
-    cd $GOPATH/src
-    git clone https://github.com/free5gc/free5gc.git
+    cd ~
+    git clone --recursive -b v3.0.3 -j `nproc` https://github.com/free5gc/free5gc.git
     cd free5gc
-    git submodule update --init --jobs `nproc`
     ```
+
     (Optional) If you want to use the nightly version, runs:
-    ```
-    cd $GOPATH/src/free5gc
+    ```bash
+    cd ~/free5gc
     git checkout master
     git submodule sync
     git submodule update --init --jobs `nproc`
@@ -73,17 +73,14 @@
 
 2. Run the script to install dependent packages
     ```bash
-    cd $GOPATH/src/free5gc
-    chmod +x ./install_env.sh
-    ./install_env.sh
-    
-    Please ignore error messages during the package dependencies installation process.
+    cd ~/free5gc
+    go mod download
     ```
     **In step 2, the folder name should remain free5gc. Please do not modify it or the compilation would fail.**
 
-3. Compile network function services in `$GOPATH/src/free5gc` individually, e.g. AMF (redo this step for each NF), or
+3. Compile network function services in `free5gc` individually, e.g. AMF (redo this step for each NF), or
     ```bash
-    cd $GOPATH/src/free5gc
+    cd ~/free5gc
     go build -o bin/amf -x src/amf/amf.go
     ```
     **To build all network functions in one command**
@@ -102,19 +99,20 @@
 
     Get Linux kernel module 5G GTP-U
     ```bash
-    git clone https://github.com/PrinzOwO/gtp5g.git
+    git clone -b v0.1.0 https://github.com/PrinzOwO/gtp5g.git
     cd gtp5g
     make
     sudo make install
     ```
 2. Build from sources
     ```bash
-    cd $GOPATH/src/free5gc/src/upf
+    cd ~/free5gc/src/upf
     mkdir build
     cd build
     cmake ..
     make -j`nproc`
     ```
     
-**Note: Config is located at** `$GOPATH/src/free5gc/src/upf/build/config/upfcfg.yaml`
+**Note: UPF's config is located at** `free5gc/src/upf/build/config/upfcfg.yaml
+   `
 
