@@ -37,5 +37,5 @@ cd ~/free5gc/
 sudo ./bin/n3iwf
 ```
 
-Or, you can use [free5GC-compose](free5GC-compose) to run free5GC inside the container.
+Or, you can use [free5GC-compose](https://github.com/free5gc/free5GC-compose) to run free5GC inside the container.
 
