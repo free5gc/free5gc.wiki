@@ -3,7 +3,7 @@
 ### A. Run Core Network 
 Option 1. Run network function service individually, e.g. AMF (redo this for each NF), or
 ```bash
-cd $GOPATH/src/free5gc
+cd ~/free5gc
 ./bin/amf
 ```
 
@@ -33,7 +33,7 @@ sudo ip link set dev ipsec0 up
 
 Run N3IWF (root privilege is required):
 ```bash
-cd $GOPATH/src/free5gc/
+cd ~/free5gc/
 sudo ./bin/n3iwf
 ```
 
