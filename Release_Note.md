@@ -1,4 +1,100 @@
 # Release Note
+## v3.0.4
++ refactor:
+    + refactor(upf): Move kernel dependency from UPF to UPDK
+    + refactor(upf): Set mismatched packet log level to debug level
+    + refactor(amf): event exposure service concurrency architecture
+    + refactor(amf): use time.AfterFunc to implement timer
+    + refactor(amf): refactor gmm fsm
+    + refactor(amf): refactor sctp server
+    + refactor(ngap): remove ngapSctp package
+    + refactor(smf): upInfo into a object
+    + refactor(pcf): modify pcf service for policyauthorization
+    + refactor(pcf): modify pcf service for ampolice
+    + refactor(pcf): BDTPolicy concurrent architecture done
+    + refactor(nrf): nrf concurrent architectrue refactor
+    + refactor(udm): udm concurrent architecture refactor
+    + refactor(udr): udr concurrent architecture refactor
++ feature:
+    + feat(upf): Support UPDK
+    + feat(upf): Support packet matching with "PacketIn" in UPF
+    + feat(amf): support “UeContextRequest“ handling
+    + feat(ans): cause 5gmm to string function
+    + feat(fsm): rewrite fsm lib
+    + feat(smf): Gin logs output to logrus
+    + feat(smf): Add CI test
+    + feat(smf): remove up ip resource in config
+    + feat(smf): change map to sync.Map (upfPool)
+    + feat(smf): Finish pfcp concurrent architecture (verified)
+    + feat(smf): finish concurrent pfcp architecture (work around)
+    + feat(smf): Pass function pointer to pfcp_udp.run()
+    + feat(smf): finish pfcp concurrent arch
+    + feat(smf): change map to sync.map(http response queue)
+    + feat(smf): add lock in upf struct
+    + feat(pcf): Gin logs output to logrus
+    + feat(pcf): Add CI test
+    + feat(nrf): Gin logs output to logrus
+    + feat(nrf): Add CI test
+    + feat(udm): Gin logs output to logrus
+    + feat(all): Add feature about separating Register IP and Binding IP
+    + feat(all): Change build.sh to makefile
+    + feat(all): Compose update to v3.0.4
++ bugfix:
+    + fix(upf): Change epoll mode to level trigger
+    + fix(upf): Bugfix about “any“ in flow description decoder
+    + fix(amf): fix GUTI registration procedure
+    + fix(amf): amf should handle security mode reject
+    + fix(amf): extent t3513 expire time
+    + fix(amf): CreateSmContextRequest error return type
+    + fix(amf): nas encrypt payload before exchanging security context (#104)
+    + fix(amf): change sctp lib to github.com/ishidawataru/sctp
+    + fix(amf): fix NSSelectionGetForPduSession error handling (free5gc/amf#6 by am677)
+    + fix(nas): fix mac algorithm switch case constant
+    + fix(nas): remove GetRegistrationRequestWith5GMM
+    + fix(smf): node ID FQDN issue
+    + fix(smf): destination interface error in uplink
+    + fix(smf): move to new flowdesc api
+    + fix(smf): format string with print & govet
+    + fix(smf): reply error response when dnn can't use
+    + fix(pcf): modify pcf for go linter
+    + fix(udm): correct subscribeToSharedDataProcedure
+    + fix(udm): correct Subscribe procedure
+    + fix(udm): fix udm context method
+    + fix(udm): correct Sequence number format
+    + fix(all): Fix free5GC coding style with golangci-lint
+
+## v3.0.3
++ refactor:
+    + refactor(amf): import NAS security algorithm from nas library
+    + refactor(amf): modify SBI service of AMF to concurrent architecture
+    + refactor(smf): Refactor user plane traffic routing Management (#26)
+    + refactor(ausf): remove ausf handler
+    + refactor(ausf): new sbi concurrent architecture
+    + refactor(udr): modify amdata service to new architecture
++ feature:
+    + feat(all): Update go version to go1.14.4
+    + feat(all): Using go module to manage package
+    + feat(amf): NAS security layer allow NEA0 (#47) from 3.0.3, test script use NEA0 as default
+    + feat(smf): Support DNS IPv4/6 request from PCO (#77)
+    + feat(smf): Reliable delivery of PFCP message
+    + feat(udr): Support Resource (PFD Data & Individual PFD Data) in Nudr_DataRepository serviceSMF
+    + feat(smf): Modify SMPolicyUpdateNotify handlerPCF:
+    + feat(openapi): Add Nsmf_EventExposure in lib/openapi
+    + feat(nas): add security package to handle NAS security algorithmfeat(nas): support NEA1 and NIA1 (#74)
+    + feat(lib): add idgenerator package
++ bugfix:
+    + fix(all): fix NF's logger level not properly set issue
+    + fix(amf): handler don't quit on error (#68 fixed by mrlnc free5gc/amf#3)
+    + fix(amf): correct NAS security encode/decode procedure (#60, #69, #73)
+    + fix(smf): Correct ULCL procedure
+    + fix(smf): Add PFCP Session Context for each PFCP Session
+    + fix(smf): Handle PDU Session Type IPv4v6 (#72)
+    + fix(smf): Missing Forwarding Parameters IE in PFCP Establishment Request (#44)
+    + fix(ausf): Fix the UDM cannot find UDR problem (#59)
+    + fix(udr): log level setting message
+    + fix(bcf): DNN shall be present when the “afRoutReq“ attribute is present.Openapi:
+    + fix(openapi): Fix linter
+
 ## v3.0.2
 + refactor:
     + (all) refactor coding style for NFs written in golang, including folder name, package name, and file name
