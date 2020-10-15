@@ -50,3 +50,19 @@ sudo ./gtp5g-link del {Dev-Name}
 4. Filter http2
 
     ![](https://i.imgur.com/ctBIYQy.png)
+
+#### 7. Decode H2C (HTTP2 clear text without TLS)
+
+The similar reason as NEA0 NAS message. Althrough H2C is clear text, wirshark still considers these packets as the normal TCP packets and does not decode them by HTTP2.
+
+To see the details of H2C packets, do the following configuration.
+
+1. Analyze → Decode As…
+
+    ![](https://i.imgur.com/NJ2brow.png)
+
+2. click Add button to add the decode rules
+
+    ![](https://i.imgur.com/Ct4KLgO.png)
+
+    Decode the packets from the TCP ports listened by each NF as HTTP2 packets.
