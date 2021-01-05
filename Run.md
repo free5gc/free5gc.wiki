@@ -1,41 +1,56 @@
 ## Run
 
-### A. Run Core Network 
-Option 1. Run network function service individually, e.g. AMF (redo this for each NF), or
+### A. Run the Core Network
+
+Option 1. Run network function services individually.  For example, to run the AMF:
+
 ```bash
 cd ~/free5gc
 ./bin/amf
 ```
 
-**Note: For N3IWF needs specific configuration in section B** 
+**Note: The N3IWF needs specific configuration, which is detailed in section B.**
 
-Option 2. Run whole core network with command
-```
+Option 2. Run whole core network
+
+```bash
+cd ~/free5gc
 ./run.sh
 ```
 
-### B. Run N3IWF (Individually)
-To run N3IWF, make sure the machine is equipped with three network interfaces. (one is for connecting AMF, another is for connecting UPF, the other is for IKE daemon)
+### B. Run the N3IWF (Individually)
 
-We need to configure each interface with a suitable IP address.
+To run an instance of the N3IWF, make sure your system is equipped with three network interfaces: the first connects to the AMF, the second connects to the UPF, and the third is for IKE daemon.
 
-We have to create an interface for IPSec traffic:
+Configure each interface with a suitable IP address.
+
+Create an interface for IPSec traffic:
+
 ```bash
 # replace <...> to suitable value
 sudo ip link add ipsec0 type vti local <IKEBindAddress> remote 0.0.0.0 key <IPSecInterfaceMark>
 ```
+
 Assign an address to this interface, then bring it up:
+
 ```bash
 # replace <...> to suitable value
 sudo ip address add <IPSecInterfaceAddress/CIDRPrefix> dev ipsec0
 sudo ip link set dev ipsec0 up
 ```
 
-Run N3IWF (root privilege is required):
+Run the N3IWF (root privilege is required):
+
 ```bash
 cd ~/free5gc/
 sudo ./bin/n3iwf
 ```
 
-Or, you can use [free5GC-compose](https://github.com/free5gc/free5GC-compose) to run free5GC inside the container.
+### C. Run all-in-one with external RAN
+
+Refer to this [sample config](./sample/ran_attach_config) if you wish to connect an external RAN with a complete free5GC core network.
+
+### D. Deploy within containers
+
+[free5gc-compose](https://github.com/free5gc/free5gc-compose/) provides a sample for the deployment of elements within containers.
 
