@@ -1,49 +1,79 @@
 ## Test
-Start Wireshark to capture any interface with `pfcp||icmp||gtp` filter and run the tests below to simulate the procedures:
+
+Start a Wireshark capture on any core-connected interface, applying the filter `'pfcp||icmp||gtp'`.
+
+In order to run the tests, first do this:
+
 ```bash
 cd ~/free5gc
 chmod +x ./test.sh
-```
+ ```
+
+The tests are all run from within `~/free5gc`.
+
 a. TestRegistration
+
 ```bash
-(In directory: ~/free5gc)
 ./test.sh TestRegistration
 ```
-b. TestServiceRequest
+
+b. TestGUTIRegistration
+
+```bash
+./test.sh TestGUTIRegistration
+```
+
+c. TestServiceRequest
+
 ```bash
 ./test.sh TestServiceRequest
 ```
-c. TestXnHandover
+
+d. TestXnHandover
+
 ```bash
 ./test.sh TestXnHandover
 ```
-d. TestDeregistration
+
+e. TestDeregistration
+
 ```bash
 ./test.sh TestDeregistration
 ```
-e. TestPDUSessionReleaseRequest
+
+f. TestPDUSessionReleaseRequest
+
 ```bash
 ./test.sh TestPDUSessionReleaseRequest
 ```
 
-f. TestPaging
-```!
+g. TestPaging
+
+```bash
 ./test.sh TestPaging
 ```
 
-g. TestN2Handover
-```!
+h. TestN2Handover
+
+```bash
 ./test.sh TestN2Handover
 ```
 
-h. TestNon3GPP
+i. TestNon3GPP
+
 ```bash
 ./test.sh TestNon3GPP
 ```
 
-i. TestULCL
+j. TestReSynchronisation
+
+```bash
+./test.sh TestReSynchronisation
+```
+
+k. TestULCL
+
 ```bash
 ./test_ulcl.sh -om 3 TestRegistration
 ```
-
 
