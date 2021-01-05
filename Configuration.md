@@ -12,6 +12,16 @@ Use Kubernets as an example. K8S has the service type that enable users to defin
 
 If you are not sure what IP you should set, just configure it as the same IP address.
 
+## Sample configuration
+
+We provide a sample config to connect to outer ran under `/sample/ran_attach_config/`. The architecture is as following.
+
+![free5GC sample config](https://i.imgur.com/xNaxBHz.png)
+
+As the result, user's RAN IP must set to 192.168.0.0/24 subnet or let the routing route to this subnet.
+
+Notice: If user wants to use the setting, aware to set 192.168.0.1 to your host as well.
+
 ## SMF Configuration
 
 ### A. Configure SMF with S-NSSAI
