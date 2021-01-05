@@ -57,7 +57,7 @@
 1. Clone free5GC project
     ```bash
     cd ~
-    git clone --recursive -b v3.0.3 -j `nproc` https://github.com/free5gc/free5gc.git
+    git clone --recursive -b v3.0.4 -j `nproc` https://github.com/free5gc/free5gc.git
     cd free5gc
     ```
 
@@ -81,11 +81,11 @@
 3. Compile network function services in `free5gc` individually, e.g. AMF (redo this step for each NF), or
     ```bash
     cd ~/free5gc
-    go build -o bin/amf -x src/amf/amf.go
+    make amf
     ```
     **To build all network functions in one command**
     ```bash
-    ./build.sh
+    make
     ```
 
 
