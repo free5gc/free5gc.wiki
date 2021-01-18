@@ -13,14 +13,15 @@ It only serves as a Intranet in the UPF topology.
 | Field    | meaning                                 |
 | -------- | --------------------------------------- |
 | scheme   | The protocol for SBI                                        |
-| ipv4Addr | SMF provide the SBI service on this IP  |
+| registerIPv4 | IP used to register to NRF  |
+| bindingIPv4 | IP used to bind the service  |
 | port     | SMF bind the SBI service to this port |
 
 ## PFCP
 
 | Field    | meaning |
 | -------- | -------- |
-| addr     | SMF bind PFCP to this IP     |
+| addr     | The IP address of N4 interface on the SMF (PFCP)     |
 
 
 ## Userplane Information
@@ -32,7 +33,7 @@ It only serves as a Intranet in the UPF topology.
 | type                  | Indicate it is RAN or specific kind of  UPF                                        |
 | an_ip                 | The IPv4 address of RAN                                                            |
 | node_id               | The PFCP IPv4 address for UPF                                                      |
-| up_resource_ip        | The user plane IPv4 address for UPF                                                |
+
 
 ***Note:  
 up_resource_ip serves as default user plane IP for the UPF.  
@@ -44,7 +45,7 @@ To understand whole PDU session config, we must take a step forward to understan
 
 | Field | meaning |
 | -------- | -------- |
-| NGAPIPList     | AMF bind NGAP to this IP     |
+| NGAPIPList     | The IP list of N2 interfaces on the AMF     |
 | SBI | Same meaning with SMF/SBI. |
 
 
@@ -52,9 +53,10 @@ To understand whole PDU session config, we must take a step forward to understan
 
 ### SMF Config
 * sbi:
-    * scheme: https
-    * ipv4Addr: 127.0.0.1
-    * port: 29502
+    * scheme: http
+    * registerIPv4: 127.0.0.2
+    * bindingIPv4: 127.0.0.2
+    * port: 8000
 * pfcp:
     * addr: 10.200.200.1
 * userplane_information:
@@ -64,8 +66,7 @@ To understand whole PDU session config, we must take a step forward to understan
             * an_ip: 192.188.2.3
         * UPF:
             * type: UPF
-            * node_id: 10.200.200.101
-            * up_resource_ip: 192.188.2.2
+            * node_id: 10.200.200.102
     * links:
         * A: gNB1
         * B: UPF
@@ -74,19 +75,22 @@ To understand whole PDU session config, we must take a step forward to understan
 * ngapIpList:
     * 127.0.0.1
 * sbi:
-    * scheme: https
-    * ipv4Addr: 127.0.0.1
-    * port: 29518
+    * scheme: http
+    * registerIPv4: 127.0.0.18
+    * bindingIPv4: 127.0.0.18
+    * port: 8000
 
 ### Representing Topology
-![](https://i.imgur.com/qBz78pt.png)
+![](https://i.imgur.com/J9WPF8q.png)
+ 
 
 
 # Example 2
 ### SMF Config
 * sbi:
     * scheme: https
-    * ipv4Addr: 127.0.0.1
+    * registerIPv4: 127.0.0.2
+    * bindingIPv4: 127.0.0.2
     * port: 29502
 * pfcp:
     * addr: 10.200.200.1
@@ -98,15 +102,12 @@ To understand whole PDU session config, we must take a step forward to understan
         * BranchingUPF:
             * type: UPF
             * node_id: 10.200.200.102
-            * up_resource_ip: 192.188.2.2
         * AnchorUPF1:
             * type: UPF
             * node_id: 10.200.200.101
-            * up_resource_ip: 192.188.2.23
         * AnchorUPF2:
             * type: UPF
             * node_id: 10.200.200.103
-            * up_resource_ip: 192.188.2.24
         * links:
           * A: gNB1
             B: BranchingUPF
@@ -120,10 +121,12 @@ To understand whole PDU session config, we must take a step forward to understan
     * 127.0.0.1
 * sbi:
     * scheme: https
-    * ipv4Addr: 127.0.0.1
-    * port: 29518
+    * registerIPv4: 127.0.0.18
+    * bindingIPv4: 127.0.0.18
+    * port: 8000
 
 ### Representing Topology
-![](https://i.imgur.com/HKN4Ck7.png)
+![](https://i.imgur.com/tMm2Owa.png)
+
 
 

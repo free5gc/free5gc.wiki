@@ -1,4 +1,91 @@
 # Release Note
+##  v3.0.5 
++ Bug Fixes
+    + AMF: AMF Crash fix for accessing ue.AccessAndMobilitySubscriptionData null data[AMF#8]
+    + AMF: Dicovery AMF param not json
+    + AMF: Inner NAS security header type
+    + AMF: S-NSSAI check PLMN support list
+    + AMF: AMF panics at HandleRegistrationComplete when Mobility/PeriodicUpdateRegistration[AMF#11]
+    + AMF: Default DNN selection
+    + AMF: AMF fails to decode id-UERadioCapability in InitialContextSetupRequest[AMF#10]
+    + AMF: ServiceRequest occurs two times when CM-CONNECTED transition[AMF#12]
+    + AMF: Missing bit shift for NIA/NEA header bits [AMF#15]
+    + AMF: Fix send to ran panic[AMF#16]
+    + AMF: AMF Crash fix for accessing null nsiInformation [AMF#9]
+    + AMF: NAS retransmission timer
+    + free5gc: Fix version using module problem
+    + free5gc: NEA2 crash issue
+    + free5gc: SM policy nullable value
+    + make: UPF build path
+    + openapi: PCC rule & session rule nullable
+    + PCF: Fix AMF status subscribe procedure
+    + test: Check NAS PDU more carefully
+    + test: Fix cwd bug in test script
+    + test: Update SCTP module
+    + N3IWF: Update N3IWF module
+    + free5gc: Fix run.sh NF termination sequence
+    + NSSF: Fix the faulty behavior when no NSI information exist for UE
+    + test: Fix 5G GUTI octet 4 (four 1bits) in testfile - registration_test.go
+    + SMF: Pick GitHub PR[#7] back
+    + SMF: SMF crash when testing ULCL
+    + SMF: Fix NewUEPreConfigPaths crash when there is only one UPF in path list
+    + SMF: SMF crashes when connection and disconnection are repeated from multiple UEs[PFCP#4]
+    + test: PDU session release request
+    + test: Remove TestRequestTwoPDUSessoins from test.sh
+    + test: Update module; fix length on NAS LastVisitedRegisterdTAI
+    + UDM: Resolve the crash issue in the context.ManageSmData when slice information in the subscriber database is mismatched.
+    + UDM: Crashes when it has zero length sNssaiList[UDM#2]
+    + UPF: UPF CPU usage 100%
+    + UPF: IPv4 subnet match failed in UPF
+    + UPF: UPF fails to free PFCP resource
+    + UPF: UPF fails to free buffered packet when repeatedly setting and releasing PDU session
+    + UPF: Fixed force-kill script using UPFgtp0 (hotfix)
+    + UPF: Crashed when receiving PDR
+    + NAS: Requested NSSAI to models function
+    + NAS: GitHub PR [#4]
+    + NAS: Fix request type constant definition
+    + NAS: NAS LastVisitedRegisteredTAI length fix[NAS#6]
+    + NAS: 5G GUTI octet 4 to four 1bits[NAS#5]
+    + NAS: fix S-NSSAI to models function[#115]
++ Features
+    + all: Add license to all NFs
+    + all: Add log level to config
+    + all: Add stricter linter (FR5GC-1713, FR5GC-1722)
+    + all: Lib go modulization
+    + all: Make NFs as go modules individually
+    + all: Remove src/app
+    + all: Modify path_until from gofree5gc to free5gc
+    + AMF: Add timer config
+    + AMF: Enhance UE log at AMF
+    + AMF: Handle SCTP notification event
+    + build: Add Makefile for go-modulized NFs
+    + CM: Add comments to the attributes in each NF config file
+    + CM: Change sleep 1 to 0.1 in run.sh, modify first NRFAMFSet to NRF default addrress, fix wrong config IP, and set NFs new SBI IP/port
+    + CM: Check config version
+    + CM: Clarify data type in config
+    + CM: Modify config file extension to .yaml
+    + CM: Modify SBI IP and port config
+    + free5gc: QER CP implementation
+    + N3IWF: Change build to member methods
+    + NF: Re-arrange NF path
+    + NRF: Let NRF wait a while for handle other NF deregisteration
+    + NRF/NSSF/AUSF/UDM/UDR/PCF: Add terminate feature
+    + PCF: Add PCF mongo DB config
+    + SMF: UPF selection includes S-NSSAI consideration
+    + SMF: Add handle heartbeat request
+    + test: Correct NGAP struct type
+    + test: Modify test to use NF as module
+    + UDM: Update module, add swap on util_3gpp:toSuci
+    + UPF: Handle multi-interface in UPF
+    + UPF: N4 QER parser
+    + UPF: More detail settings in UPF README
+    + webconsole: Support multi-smData in backend
+    + NAS: Added AddPCscfIPv4Address for IMS support[NAS#7]
+    + NGAP: define NGAP PPID constant
++ Refactor
+    + AMF: Session management procedure at AMF
+    + AMF: NGAP connection handling
+
 ## v3.0.4
 + refactor:
     + refactor(upf): Move kernel dependency from UPF to UPDK

@@ -39,6 +39,7 @@ You will not be able to run most of the tests in [Test](#test) section unless yo
         echo 'export GOPATH=$HOME/go' >> ~/.bashrc
         echo 'export GOROOT=/usr/local/go' >> ~/.bashrc
         echo 'export PATH=$PATH:$GOPATH/bin:$GOROOT/bin' >> ~/.bashrc
+        echo 'export GO111MODULE=auto' >> ~/.bashrc
         source ~/.bashrc
     ```
 
@@ -71,34 +72,28 @@ sudo systemctl stop ufw
 ### B. Install Control Plane Elements
 
 1. Clone the free5GC repository
-    * To install the latest stable build (v3.0.4):
+    * To install the latest stable build (v3.0.5):
 
     ```bash
         cd ~
-        git clone --recursive -b v3.0.4 -j `nproc` https://github.com/free5gc/free5gc.git
+        git clone --recursive -b v3.0.5 -j `nproc` https://github.com/free5gc/free5gc.git
         cd free5gc
     ```
 
-    * Alternatively, if you wish to install the latest nightly build:
+    * **(Alternatively)** to install the latest nightly build:
 
     ```bash
         cd ~/free5gc
-        git checkout master
+        git checkout main
         git submodule sync
         git submodule update --init --jobs `nproc`
-        git submodule foreach git checkout master
+        git submodule foreach git checkout main
         git submodule foreach git pull --jobs `nproc`
     ```
 
-2. Install all Go module dependencies
-
-```bash
-cd ~/free5gc
-go mod download
-```
 **NOTE: the root folder name for this repository must be `free5gc`.  If it is changed, compilation will fail.**
 
-3. Compile network function services in `free5gc`
+2. Compile network function services in `free5gc`
     * To do so individually (e.g., AMF only):
 
     ```bash
@@ -110,7 +105,7 @@ go mod download
 
     ```bash
         cd ~/free5gc
-        make all
+        make
     ```
 
 ### C. Install User Plane Function (UPF)
@@ -132,22 +127,57 @@ sudo make install
 
 3. Build the UPF (you may skip this step if you built all network functions above):
 
-   a. to build using make:
+   * to build using make:
 
    ```bash
    cd ~/free5gc
    make upf
    ```
 
-   b. alternatively, to build manually:
+   * **(Alternatively)** to build manually:
 
    ```bash
-   cd ~/free5gc/src/upf
+   cd ~/free5gc/NFs/upf
    mkdir build
    cd build
    cmake ..
    make -j`nproc`
    ```
 
-4. Customize the UPF as desired.  The UPF configuration file is `free5gc/src/upf/build/config/upfcfg.yaml`.
+4. Customize the UPF as desired.  The UPF configuration file is `free5gc/NFs/upf/build/config/upfcfg.yaml`.
 
+### D. Build and run WebConsole
+
+1. Before building WebConsole, install nodejs and yarn package first:
+
+```bash
+sudo apt remove cmdtest
+sudo apt remove yarn
+curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+sudo apt-get update
+sudo apt-get install -y nodejs yarn
+```
+
+2. Build WebConsole
+
+   * to build using make:
+
+   ```bash
+   cd ~/free5gc
+   make webconsole
+   ```
+
+   * **(Alternatively)** to build manually:
+
+   ```bash
+   cd ~/free5gc/webconsole/frontend
+   yarn install
+   yarn build
+   rm -rf ../public
+   cp -R build ../public
+   cd ..
+   go build -o bin/webconsole server.go
+   ```
+
+   **Note: 2GB or more of OS memory is recommended. WebConsole may be failed to build if memory is less then 1GB.**
