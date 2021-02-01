@@ -146,9 +146,9 @@ sudo make install
 
 4. Customize the UPF as desired.  The UPF configuration file is `free5gc/NFs/upf/build/config/upfcfg.yaml`.
 
-### D. Build and run WebConsole
+### D. Install WebConsole
 
-1. Before building WebConsole, install nodejs and yarn package first:
+1. Before building WebConsole, install nodejs and yarn packages first:
 
 ```bash
 sudo apt remove cmdtest
