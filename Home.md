@@ -5,9 +5,9 @@ For installation, please check:
 - [Installation](Installation)
 
 For how to configure, check on:
-- [Webconsole](New-Subscriber-via-webconsole)
 - [Configuration](Configuration)
 - [SMF](SMF-Config)
+- [New Subscriber via Webconsole](New-Subscriber-via-webconsole)
 
 For Running free5GC, check:
 - [Testing free5GC](Test)
