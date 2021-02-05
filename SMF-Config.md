@@ -31,7 +31,6 @@ It only serves as a Intranet in the UPF topology.
 | up_nodes              | The node in the user plane topology. Includes gNodeB, I-UPF and A-UPF              |
 |          links             |   The edge in the user plane topology                                                                                 |
 | type                  | Indicate it is RAN or specific kind of  UPF                                        |
-| an_ip                 | The IPv4 address of RAN                                                            |
 | node_id               | The PFCP IPv4 address for UPF                                                      |
 
 
@@ -63,7 +62,6 @@ To understand whole PDU session config, we must take a step forward to understan
     * up_nodes:
         * gNB1:
             * type: AN
-            * an_ip: 192.188.2.3
         * UPF:
             * type: UPF
             * node_id: 10.200.200.102
@@ -98,7 +96,6 @@ To understand whole PDU session config, we must take a step forward to understan
     * up_nodes:
         * gNB1:
             * type: AN
-            * an_ip: 192.188.2.3
         * BranchingUPF:
             * type: UPF
             * node_id: 10.200.200.102
