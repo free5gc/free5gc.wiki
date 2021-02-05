@@ -8,6 +8,15 @@ Option 1. Run network function services individually.  For example, to run the A
 cd ~/free5gc
 ./bin/amf
 ```
+NFs should be run in priority as below:
+```
+NRF > UDR > UDM > AUSF > NSSF > AMF > PCF > UPF > SMF > N3IWF
+```
+1. Other NFs will register to NRF
+2. PCF will query AMF service via NRF
+3. SMF will query AMF and PCF service via NRF, and set up PFCP association with UPF
+4. N3IWF will set up NGAP connection to AMF
+
 
 **Note: The N3IWF needs specific configuration, which is detailed in section B.**
 
