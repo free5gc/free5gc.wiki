@@ -119,7 +119,7 @@ uname -r
 2. Retrieve the 5G GTP-U kernel module using `git` and build it
 
 ```bash
-git clone https://github.com/PrinzOwO/gtp5g.git
+git clone -b v0.2.1 https://github.com/PrinzOwO/gtp5g.git
 cd gtp5g
 make
 sudo make install
