@@ -161,6 +161,13 @@ sudo apt-get install -y nodejs yarn
 
 2. Build WebConsole
 
+   * **(Alternatively) If your free5gc version is v3.0.5, please checkout the WebConsole version to v1.0.1**
+
+   ```bash
+   cd ~/free5gc/webconsole
+   git checkout v1.0.1
+   ```
+
    * to build using make:
 
    ```bash
