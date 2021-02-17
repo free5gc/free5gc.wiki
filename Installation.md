@@ -45,7 +45,7 @@ You will not be able to run most of the tests in [Test](#test) section unless yo
 
     * Further information and installation instructions for `golang` are available at the [official golang site](https://golang.org/doc/install).
 
-3. Control-plane Supporting Pacakges
+3. Control-plane Supporting Packages
 
 ```bash
 sudo apt -y update
