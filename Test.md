@@ -6,6 +6,7 @@ In order to run the tests, first do this:
 
 ```bash
 cd ~/free5gc
+make upf
 chmod +x ./test.sh
  ```
 
