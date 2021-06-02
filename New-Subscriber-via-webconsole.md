@@ -4,7 +4,7 @@
 
 ### 2. (Optional)Delete MongoDB 
 
-If another version of free5gc is ran before, you have to delete MongoDB.
+If another version of free5GC was ran before, you have to delete MongoDB.
     
     $ mongo --eval "db.dropDatabase()" free5gc
     
