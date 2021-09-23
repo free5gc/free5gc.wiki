@@ -3,11 +3,11 @@
 ### A. Prerequisites
 
 1. Linux Kernel Version
-    * In order to use the UPF element, you must use the `5.0.0-23-generic` version of the Linux kernel.  free5gc uses the [gtp5g kernel module](https://github.com/PrinzOwO/gtp5g), which has been tested and compiled against that kernel version only.  To determine the version of the Linux kernel you are using:
+    * In order to use the UPF element, you must use the `5.0.0-23-generic` or `5.4.x` version of the Linux kernel.  free5gc uses the [gtp5g kernel module](https://github.com/free5gc/gtp5g), which has been tested and compiled against that kernel versions only. If you installed Ubuntu 20.04, the version looks like 5.4.x. To determine the version of the Linux kernel you are using:
 
     ```bash
         $ uname -r
-        5.0.0-23-generic
+        5.4.0-65-generic
     ```
 
 You will not be able to run most of the tests in [Test](#test) section unless you deploy a UPF.
