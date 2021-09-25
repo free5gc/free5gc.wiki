@@ -10,7 +10,7 @@
         5.4.0-65-generic
     ```
 
-You will not be able to run most of the tests in [Test](#test) section unless you deploy a UPF.
+You will not be able to run most of the tests in [Test](https://github.com/free5gc/free5gc/wiki/Test) section unless you deploy a UPF.
 
 2. Golang Version
     * As noted above, free5gc is built and tested with Go 1.14.4
