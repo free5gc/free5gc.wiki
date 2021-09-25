@@ -73,11 +73,11 @@ sudo systemctl stop ufw
 ### B. Install Control Plane Elements
 
 1. Clone the free5GC repository
-    * To install the latest stable build (v3.0.5):
+    * To install the latest stable build (v3.0.6):
 
     ```bash
         cd ~
-        git clone --recursive -b v3.0.5 -j `nproc` https://github.com/free5gc/free5gc.git
+        git clone --recursive -b v3.0.6 -j `nproc` https://github.com/free5gc/free5gc.git
         cd free5gc
     ```
 
@@ -111,7 +111,7 @@ sudo systemctl stop ufw
 
 ### C. Install User Plane Function (UPF)
 
-1. As noted above, the GTP kernel module used by the UPF requires that you use Linux kernel version `5.0.0-23-generic`.  To verify your version:
+1. As noted above, the GTP kernel module used by the UPF requires that you use Linux kernel version `5.0.0-23-generic` or `5.4.x`.  To verify your version:
 
 ```bash
 uname -r
@@ -120,7 +120,7 @@ uname -r
 2. Retrieve the 5G GTP-U kernel module using `git` and build it
 
 ```bash
-git clone -b v0.2.1 https://github.com/free5gc/gtp5g.git
+git clone -b v0.4.0 https://github.com/free5gc/gtp5g.git
 cd gtp5g
 make
 sudo make install
@@ -161,13 +161,6 @@ sudo apt-get install -y nodejs yarn
 ```
 
 2. Build WebConsole
-
-   * **(Alternatively) If your free5gc version is v3.0.5, please checkout the WebConsole version to v1.0.1**
-
-   ```bash
-   cd ~/free5gc/webconsole
-   git checkout v1.0.1
-   ```
 
    * to build using make:
 
