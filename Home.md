@@ -14,6 +14,10 @@ For Running free5GC, check:
 - [Running free5GC](Run)
 - [free5GC Compose](/free5gc/free5gc-compose)
 
+Advanced environment setup:
+- [Multiple SMF, DNN, and UPF (including ULCL)](https://www.youtube.com/watch?v=AEMrjKRWarw)
+- [Select nearby UPF according to the connected gNodeB](https://github.com/s5uishida/free5gc_ueransim_nearby_upf_sample_config)
+
 Others
 - [Trouble Shooting](Trouble_Shooting)
 - [Appendix](Appendix)
