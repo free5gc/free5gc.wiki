@@ -2,6 +2,11 @@
 
 ### A. Run the Core Network
 
+**(Optional) Before you run the Core Network, it is better to drop the old NF Profiles in DB:**
+```bash
+mongo --eval "db.NfProfile.drop()" free5gc
+```
+
 Option 1. Run network function services individually.  For example, to run the AMF:
 
 ```bash
