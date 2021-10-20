@@ -1,4 +1,78 @@
 # Release Note
+##  v3.0.6
+- Features:
+  - feat(amf): Add AMFNetworkFeatureSupport5GS in amf config file (amf#29)
+  - feat(amf): Support to send Unsubscribe message to UDM (amf#24)
+  - feat(amf): Add locality in config and select SMF by locality (amf#37)
+  - feat(amf): According to msg accessType to give Nas connection identify (amf#41)
+  - feat(smf): multiple UPF support for v3.0.5 (smf#22)
+  - feat(smf): P-CSCF IPv4 support for smf (needed for ims dnn) (smf#21)
+  - feat(smf): Add PLMNList in config (smf#23)
+  - feat(smf): Add locality in config and NF Profile of SMF (smf#25)
+  - feat(udm): Maintain multiple provisioned home network keys (udm#6)
+  - feat(udr): Add ipv4Addresses in NF Profile (udr#3)
+  - feat(all): Add GitHub Action
+
+- Bug fixes:
+
+  - fix(amf): memory increase due to the IDGenerator's leakage to allocate (amf#23)
+  - fix(amf): DeepEqual between pointer with entity bug (amf#20)
+  - fix(amf): Initial UE Message before NGSetupRequest crash (amf#26)
+  - fix(amf): panics when retransmission processing of Registration Accept (amf#17)
+  - fix(amf): TestPDUSessionReleaseRequest failure due to missing PDUsessionResourceSetupRequest caused by missing locking (amf#25)
+  - fix(amf): UE will not reconnect if the AMF reboots without sending a deregistration to UE (amf#32)
+  - fix(amf): panics when receiving UeContextReleaseComplete continuously (amf#34)
+  - fix(amf): Reject registration if old AMF transfer fails (amf#28)(amf#36)
+  - fix(amf): Handled AUSF peer failure (amf#31)
+  - fix(amf): failure to decode Registration Request(GUTI) (amf#35)
+  - fix(amf): panics on receiving Deregistration Request after receiving UEContextReleaseComplete (amf#33)
+  - fix(amf): Detach old ranUe when amfUe attaches new ranUe
+  - fix(amf): HandleAuthenticationFailure() include RAND in AuthenticateRequest (amf#27)
+  - fix(amf): not SendUpdateSmContextDeactivateUpCnxState if SmContext is not found
+  - fix(amf): Remove redundant DetachRanUe
+  - fix(amf): The sm-context is not modified when a service request (mo-data) is received (amf#38)
+  - fix(amf): Error indication on NGAP request for a non-existent AMF-UE-NGAP-ID is incorrect (amf#39)
+  - fix(amf): Responds to SecurityModeReject in a mobility update (amf#40)
+  - fix(amf): fix member name of AuthenticationCtx.Link map
+  - fix(smf): There is a memory increase in SMF due to the IDGenerator's leakage (smf#12)
+  - fix(smf): condition of include PCO in PDU SessionEstablishmentAccept (smf#14)
+  - fix(smf): Add handling of nasMessage.PDUSessionTypeIPv4IPv6 for getting EndPoint address (smf#13)
+  - fix(smf): transition the state before sending pfcp message (smf#19)
+  - fix(smf): 5GSM cause IE always presents in PDU session establishment accept (smf#20)
+  - fix(smf): Add PDU Session Aggregate Maximum Bit Rate IE for NonGBR QoS flow
+  - fix(smf): panic when UL/DL tunnels release
+  - fix(smf): release UE IP when PDU release
+  - fix(smf): handover send to ngap n3 ip
+  - fix(smf): redundant PDU Session Resource setup requests
+  - fix(smf): update PSA check pfcp Context state
+  - fix(smf): empty NetworkInstacne value in first CreatePDR (smf#24)
+  - fix(smf): GTP-TEID setting for target-RAN during XnHandover. (smf#26)
+  - fix(smf): PDU Session Establishment panic without DNN for subscription (smf#28)
+  - fix(udm): Add correct handling of Unsubscribe. (udm#4)
+  - fix(udm): resynchronization process fails with determined values of SQN (udm#5)
+  - fix(upf): When the UE send registration and deregistration repeatedly, the UPF drops with SEGV (upf#14)
+  - fix(upf): Sync up to libgtp5gnl v0.3.0 for QER support (upf#17)
+  - fix(upf): When DL data continues to flow without a Paging response, an error will occur due to double memory release in UPF (upf#15)
+  - fix(upf): An abend may result in a bufBlk leak or NULL access. (upf#29)
+  - fix(upf): fix PfcpAddNodeWithSeid preferIPv4 and typo
+  - fix(upf): The spinlock should be released when we got failed in function (upf#22)
+  - fix(upf): Fixed the IPv6 argument set in PfcpSockaddrToFSeid is that of IPv4 (upf#24)
+  - fix(upf): Fixed index reference error in debug statement (upf#25)
+  - fix(upf): Add missing \n in help message (upf#26)
+  - fix(upf): Fixed globalXactId after that equal to MAX_XACT_ID (upf#30)
+  - fix(upf): When DL data continues to flow without a Paging response,the UPF freezes when a buffer error occurs in the UPF. (upf#31)
+  - fix(upf): When multiple PFCP Session Report Requests are sent to SMF and PFCP Session Report Responce is received, xact management information becomes abnormal. (upf#32)
+  - fix(upf): SegFault due to Double Delete of PFCP Transaction. (upf#33)
+  - fix(upf): Parsing PFCP Messages May Parse Information Other Than Received. (upf#34)
+  - fix(upf): "spin_unlock" is executed twice on error. (upf#36)
+  - fix(upf): UPF send multiple buffered packet by 1 GTP packet when paging (upf#37)
+  - fix(ausf): Set RAND only if AMF doesn't send it. (ausf#3)
+  - fix(ausf): fix member name of UeAuthenticationCtx.Links map
+  - fix(webconsole): Support to modify a subscriber (webconsole#9)
+  - fix(n3iwf): fix wrong AN-parameter format, and fix ping fail because gtp5g updated (n3iwf#5)
+  - fix(nrf): Proper expiration time claim implementation, exp should be NumericDate (nrf#1)
+  - fix(nrf): Update nf_management.go (nrf#2)
+
 ##  v3.0.5 
 + Bug Fixes
     + AMF: AMF Crash fix for accessing ue.AccessAndMobilitySubscriptionData null data[AMF#8]
