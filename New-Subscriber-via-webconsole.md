@@ -10,8 +10,8 @@ If another version of free5GC was ran before, you have to delete MongoDB.
     
 ### 3. Run WebConsole server
 ```
-$ cd ~/free5gc
-$ ./webconsole/bin/webconsole
+$ cd ~/free5gc/webconsole
+$ ./bin/webconsole
 ```
     
 ### 4. Use browser to connect to WebConsole
