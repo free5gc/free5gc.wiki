@@ -92,8 +92,6 @@ sudo systemctl stop ufw
         git submodule foreach git pull --jobs `nproc`
     ```
 
-**NOTE: the root folder name for this repository must be `free5gc`.  If it is changed, compilation will fail.**
-
 2. Compile network function services in `free5gc`
     * To do so individually (e.g., AMF only):
 
