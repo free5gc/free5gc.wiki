@@ -73,11 +73,11 @@ sudo systemctl stop ufw
 ### B. Install Control Plane Elements
 
 1. Clone the free5GC repository
-    * To install the latest stable build (v3.0.6):
+    * To install the latest stable build (v3.0.7):
 
     ```bash
         cd ~
-        git clone --recursive -b v3.0.6 -j `nproc` https://github.com/free5gc/free5gc.git
+        git clone --recursive -b v3.0.7 -j `nproc` https://github.com/free5gc/free5gc.git
         cd free5gc
     ```
 
