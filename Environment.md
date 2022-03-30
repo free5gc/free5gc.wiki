@@ -27,5 +27,16 @@ This guide assumes that you will run all 5GC elements on a single machine.
 
 ## Hardware Tested 
 
-In the market today, there are neither hardware gNB nor hardware UEs that interface directly with a standalone 5GC, so no hardware testing has yet been performed against free5gc.
+Some UE and gNodeB Hardware have been tested with free5GC by community members:
+- UE:
+    - Huawei P40 5G ([forum link](https://forum.free5gc.org/t/running-free5gc-stage3-with-amarisoft-gnodeb-ue/532))
+    - Huawei Mate30 5G ([forum link](https://forum.free5gc.org/t/real-ue-register-failed/281))
+    - Samsung S20 5G
+    - APAL MiFi 5G
+- gNodeB:
+    - Amarisoft gNodeB ([forum link](https://forum.free5gc.org/t/running-free5gc-stage3-with-amarisoft-gnodeb-ue/532))
+    - Nokia gNodeB ([forum link](https://forum.free5gc.org/t/real-ue-register-failed/281))
 
+Welcome to report the tested Hardware not listed above on Github issue or free5GC forum.
+
+PS: if you don't have any hardware available, suggest to use [UERANSIM](https://github.com/aligungr/UERANSIM) to simulate.
