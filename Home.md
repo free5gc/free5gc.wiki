@@ -15,6 +15,7 @@ For Running free5GC, check:
 - [free5GC Compose](/free5gc/free5gc-compose)
 
 Advanced environment setup:
+- [Running UERANSIM against free5GC](https://www.free5gc.org/installations/stage-3-sim-install/)
 - [Multiple SMF, DNN, and UPF (including ULCL)](https://www.youtube.com/watch?v=AEMrjKRWarw)
 - [Select nearby UPF according to the connected gNodeB](https://github.com/s5uishida/free5gc_ueransim_nearby_upf_sample_config)
 
