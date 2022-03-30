@@ -39,4 +39,6 @@ Some UE and gNodeB Hardware have been tested with free5GC by community members:
 
 Welcome to report the tested Hardware not listed above on Github issue or free5GC forum.
 
-PS: if you don't have any hardware available, suggest to use [UERANSIM](https://github.com/aligungr/UERANSIM) to simulate.
+**PS:** if you don't have any hardware available, suggest to use [UERANSIM](https://github.com/aligungr/UERANSIM) to simulate.
+
+(Refer to **Advanced environment setup** section)
