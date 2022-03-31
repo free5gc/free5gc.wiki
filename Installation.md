@@ -73,11 +73,11 @@ sudo systemctl stop ufw
 ### B. Install Control Plane Elements
 
 1. Clone the free5GC repository
-    * To install the latest stable build (v3.0.7):
+    * To install the latest stable build (v3.1.0):
 
     ```bash
         cd ~
-        git clone --recursive -b v3.0.7 -j `nproc` https://github.com/free5gc/free5gc.git
+        git clone --recursive -b v3.1.0 -j `nproc` https://github.com/free5gc/free5gc.git
         cd free5gc
     ```
 
@@ -118,7 +118,7 @@ uname -r
 2. Retrieve the 5G GTP-U kernel module using `git` and build it
 
 ```bash
-git clone -b v0.4.0 https://github.com/free5gc/gtp5g.git
+git clone -b v0.5.3 https://github.com/free5gc/gtp5g.git
 cd gtp5g
 make
 sudo make install
