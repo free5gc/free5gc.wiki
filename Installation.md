@@ -143,7 +143,7 @@ sudo make install
    make -j`nproc`
    ```
 
-4. Customize the UPF as desired.  The UPF configuration file is `free5gc/NFs/upf/build/config/upfcfg.yaml`.
+4. Customize the UPF as desired. The UPF configuration file in `run.sh` is `free5gc/config/upfcfg.yaml`.
 
 ### D. Install WebConsole
 
