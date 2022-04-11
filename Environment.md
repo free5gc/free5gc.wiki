@@ -27,13 +27,18 @@ This guide assumes that you will run all 5GC elements on a single machine.
 
 ## Hardware Tested 
 
-Some UE and gNodeB Hardware have been tested with free5GC by community members:
+Some UE and gNodeB Hardware have been tested with free5GC by partners or community members:
 - UE:
+    - [APAL 5G Dongle](https://www.apaltec.com/dongle/)
+    - [APAL 5G MiFi](https://www.apaltec.com/mifi/)
+    - [Samsung S21 5G](https://www.samsung.com/us/smartphones/galaxy-s21-5g/)
     - Huawei P40 5G ([forum link](https://forum.free5gc.org/t/running-free5gc-stage3-with-amarisoft-gnodeb-ue/532))
     - Huawei Mate30 5G ([forum link](https://forum.free5gc.org/t/real-ue-register-failed/281))
-    - Samsung S20 5G
-    - APAL MiFi 5G
 - gNodeB:
+    - Alpha gNodeB
+    - Compal gNodeB
+    - Lions gNodeB
+    - ITRI gNodeB
     - Amarisoft gNodeB ([forum link](https://forum.free5gc.org/t/running-free5gc-stage3-with-amarisoft-gnodeb-ue/532))
     - Nokia gNodeB ([forum link](https://forum.free5gc.org/t/real-ue-register-failed/281))
 
