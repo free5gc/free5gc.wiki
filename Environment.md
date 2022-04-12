@@ -28,7 +28,7 @@ This guide assumes that you will run all 5GC elements on a single machine.
 ## Hardware Tested 
 
 Some 5G UE and gNodeB hardware have been tested with free5GC by partners or community members:
-- UE:
+- 5G UE (Support 5G SA):
     - [APAL 5G Dongle](https://www.apaltec.com/dongle/)
     - [APAL 5G MiFi](https://www.apaltec.com/mifi/)
     - [Samsung S21 5G](https://www.samsung.com/us/smartphones/galaxy-s21-5g/)
