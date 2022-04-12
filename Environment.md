@@ -27,7 +27,7 @@ This guide assumes that you will run all 5GC elements on a single machine.
 
 ## Hardware Tested 
 
-Some UE and gNodeB Hardware have been tested with free5GC by partners or community members:
+Some 5G UE and gNodeB hardware have been tested with free5GC by partners or community members:
 - UE:
     - [APAL 5G Dongle](https://www.apaltec.com/dongle/)
     - [APAL 5G MiFi](https://www.apaltec.com/mifi/)
@@ -37,12 +37,12 @@ Some UE and gNodeB Hardware have been tested with free5GC by partners or communi
 - gNodeB:
     - Alpha gNodeB
     - Compal gNodeB
-    - Lions gNodeB
     - ITRI gNodeB
+    - Lions gNodeB
     - Amarisoft gNodeB ([forum link](https://forum.free5gc.org/t/running-free5gc-stage3-with-amarisoft-gnodeb-ue/532))
     - Nokia gNodeB ([forum link](https://forum.free5gc.org/t/real-ue-register-failed/281))
 
-Welcome to report the tested Hardware not listed above on Github issue or free5GC forum.
+Welcome to report the tested hardware not listed above on Github issue or free5GC forum.
 
 **PS:** if you don't have any hardware available, suggest to use [UERANSIM](https://github.com/aligungr/UERANSIM) to simulate.
 
