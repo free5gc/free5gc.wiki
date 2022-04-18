@@ -37,6 +37,7 @@ Some 5G UE and gNodeB hardware have been tested with free5GC by partners or comm
 - gNodeB:
     - Alpha gNodeB
     - Compal gNodeB
+    - FII gNodeB
     - ITRI gNodeB
     - Lions gNodeB
     - Amarisoft gNodeB ([forum link](https://forum.free5gc.org/t/running-free5gc-stage3-with-amarisoft-gnodeb-ue/532))
