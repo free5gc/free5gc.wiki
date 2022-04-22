@@ -53,6 +53,12 @@ sudo apt -y install mongodb wget git
 sudo systemctl start mongodb
 ```
 
+* **WARNING: MongoDB 5.0+ requires a CPU with AVX support. Or downgrade your MongoDB to 4.4**
+
+    * see https://www.mongodb.com/community/forums/t/mongodb-5-0-cpu-intel-g4650-compatibility/116610/2
+
+    * see also [docker-library/mongo#485 (comment)](https://github.com/docker-library/mongo/issues/485#issuecomment-891991814)
+
 4. User-plane Supporting Packages
 
 ```bash
