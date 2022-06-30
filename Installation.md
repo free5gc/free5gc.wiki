@@ -64,7 +64,6 @@ sudo systemctl start mongodb
 ```bash
 sudo apt -y update
 sudo apt -y install git gcc g++ cmake autoconf libtool pkg-config libmnl-dev libyaml-dev
-go get -u github.com/sirupsen/logrus
 ```
 
 5. Linux Host Network Settings
@@ -79,11 +78,11 @@ sudo systemctl stop ufw
 ### B. Install Control Plane Elements
 
 1. Clone the free5GC repository
-    * To install the latest stable build (v3.1.0):
+    * To install the latest stable build (v3.2.0):
 
     ```bash
         cd ~
-        git clone --recursive -b v3.1.0 -j `nproc` https://github.com/free5gc/free5gc.git
+        git clone --recursive -b v3.2.0 -j `nproc` https://github.com/free5gc/free5gc.git
         cd free5gc
     ```
 
@@ -124,7 +123,7 @@ uname -r
 2. Retrieve the 5G GTP-U kernel module using `git` and build it
 
 ```bash
-git clone -b v0.5.3 https://github.com/free5gc/gtp5g.git
+git clone -b v0.6.2 https://github.com/free5gc/gtp5g.git
 cd gtp5g
 make
 sudo make install
@@ -137,16 +136,6 @@ sudo make install
    ```bash
    cd ~/free5gc
    make upf
-   ```
-
-   * **(Alternatively)** to build manually:
-
-   ```bash
-   cd ~/free5gc/NFs/upf
-   mkdir build
-   cd build
-   cmake ..
-   make -j`nproc`
    ```
 
 4. Customize the UPF as desired. The UPF configuration file in `run.sh` is `free5gc/config/upfcfg.yaml`.
