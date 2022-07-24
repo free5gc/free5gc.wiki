@@ -66,15 +66,15 @@ i. TestNon3GPP
 ./test.sh TestNon3GPP
 ```
 
-j. TestReSynchronisation
+j. TestReSynchronization
 
 ```bash
-./test.sh TestReSynchronisation
+./test.sh TestReSynchronization
 ```
 
 k. TestULCL
 
 ```bash
-./test_ulcl.sh -om 3 TestRegistration
+./test_ulcl.sh TestRequestTwoPDUSessions
 ```
 
