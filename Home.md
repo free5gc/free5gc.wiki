@@ -18,6 +18,8 @@ Advanced environment setup:
 - [Running UERANSIM against free5GC](https://www.free5gc.org/installations/stage-3-sim-install/)
 - [Multiple SMF, DNN, and UPF (including ULCL)](https://www.youtube.com/watch?v=AEMrjKRWarw)
 - [Select nearby UPF according to the connected gNodeB](https://github.com/s5uishida/free5gc_ueransim_nearby_upf_sample_config)
+- [Select UPF based on S-NSSAI](https://github.com/s5uishida/free5gc_ueransim_snssai_upf_sample_config)
+- [ULCL](https://github.com/s5uishida/free5gc_ueransim_ulcl_sample_config)
 
 Others
 - [Trouble Shooting](Trouble_Shooting)
