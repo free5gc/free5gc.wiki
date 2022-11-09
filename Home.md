@@ -12,7 +12,10 @@ For how to configure, check on:
 For Running free5GC, check:
 - [Testing free5GC](Test)
 - [Running free5GC](Run)
-- [free5GC Compose](/free5gc/free5gc-compose)
+
+For Container deployment:
+- [free5GC Compose](/free5gc/free5gc-compose) (Docker Compose)
+- [Towards5gs-helm](/Orange-OpenSource/towards5gs-helm) (Kubernetes)
 
 Advanced environment setup:
 - [Running UERANSIM against free5GC](https://www.free5gc.org/installations/stage-3-sim-install/)
