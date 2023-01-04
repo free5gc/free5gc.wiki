@@ -33,7 +33,12 @@ cd lib/libgtp5gnl/tools
 sudo ./gtp5g-link del {Dev-Name}
 ```
 
-#### 6. Decode HTTP/2 packet in Wireshark
+#### 6. `UPF Cli Run Error: open Gtp5g: open link: create: file exists`
+```bash
+sudo ip link del upfgtp
+```
+
+#### 7. Decode HTTP/2 packet in Wireshark
     
 1. Run Network Function
 
