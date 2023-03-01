@@ -3,10 +3,10 @@
 free5gc has been tested against the following environment:
 
 - Software
-    - OS: Ubuntu 18.04
+    - OS: Ubuntu 20.04.1
     - gcc 7.3.0
     - Go 1.14.4 linux/amd64
-    - kernel version 5.0.0-23-generic
+    - kernel version 5.4.0-42-generic
 
 The listed kernel version is required for the UPF element.
 
