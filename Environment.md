@@ -42,6 +42,7 @@ Some 5G UE and gNodeB hardware have been tested with free5GC by partners or comm
     - Lions gNodeB
     - Amarisoft gNodeB ([forum link](https://forum.free5gc.org/t/running-free5gc-stage3-with-amarisoft-gnodeb-ue/532))
     - Nokia gNodeB ([forum link](https://forum.free5gc.org/t/real-ue-register-failed/281))
+    - Nokia (AMIA AirScale Indoor Subrack 473098A)
 
 Welcome to report the tested hardware not listed above on Github issue or free5GC forum.
 
