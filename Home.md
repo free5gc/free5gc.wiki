@@ -1,32 +1,39 @@
-Welcome to the free5gc wiki!
+<p align="center">
+<a href="https://free5gc.org"><img width="40%" src="https://forum.free5gc.org/uploads/default/original/1X/324695bfc6481bd556c11018f2834086cf5ec645.png" alt="free5GC"/></a>
+</p>
 
-For installation, please check:
-- [Environment](Environment)
-- [Installation](Installation)
+<p align="center">
+<a href="https://github.com/free5gc/free5gc/releases"><img src="https://img.shields.io/github/v/release/free5gc/free5gc?color=orange" alt="Release"/></a>
+<a href="https://github.com/free5gc/free5gc/blob/master/LICENSE.txt"><img src="https://img.shields.io/github/license/free5gc/free5gc?color=blue" alt="License"/></a>
+<a href="https://forum.free5gc.org"><img src="https://img.shields.io/discourse/topics?server=https%3A%2F%2Fforum.free5gc.org&color=lightblue" alt="Forum"/></a>
+<a href="https://www.codefactor.io/repository/github/free5gc/free5gc"><img src="https://www.codefactor.io/repository/github/free5gc/free5gc/badge" alt="CodeFactor" /></a>
+<a href="https://goreportcard.com/report/github.com/free5gc/free5gc"><img src="https://goreportcard.com/badge/github.com/free5gc/free5gc" alt="Go Report Card" /></a>
+<a href="https://github.com/free5gc/free5gc/pulls"><img src="https://img.shields.io/badge/PRs-Welcome-brightgreen" alt="PRs Welcome"/></a>
+</p>
 
-For how to configure, check on:
-- [Configuration](Configuration)
-- [SMF](SMF-Config)
-- [New Subscriber via Webconsole](New-Subscriber-via-webconsole)
+## What is free5GC
 
-For Running free5GC, check:
-- [Testing free5GC](Test)
-- [Running free5GC](Run)
+The free5GC is an open-source project for 5th generation (5G) mobile core networks. The ultimate goal of this project is to implement the 5G core network (5GC) defined in 3GPP Release 15 (R15) and beyond.
 
-For Container deployment:
-- [free5GC Compose](/free5gc/free5gc-compose) (Docker Compose)
-- [Towards5gs-helm](/Orange-OpenSource/towards5gs-helm) (Kubernetes)
+For more information, please refer to [free5GC official site](https://free5gc.org/).
 
-Advanced environment setup:
-- [Running UERANSIM against free5GC](https://www.free5gc.org/installations/stage-3-sim-install/)
-- [Multiple SMF, DNN, and UPF (including ULCL)](https://www.youtube.com/watch?v=AEMrjKRWarw)
-- [Select nearby UPF according to the connected gNodeB](https://github.com/s5uishida/free5gc_ueransim_nearby_upf_sample_config)
-- [Select UPF based on S-NSSAI](https://github.com/s5uishida/free5gc_ueransim_snssai_upf_sample_config)
-- [ULCL](https://github.com/s5uishida/free5gc_ueransim_ulcl_sample_config)
-- [Netns5g - A free5gc and UERANSIM deployment using Linux network namespaces](https://github.com/konradkar2/netns5g)
+## Documentation
 
-Others
-- [Trouble Shooting](Trouble_Shooting)
-- [Appendix](Appendix)
-- [Release Note](Release_Note)
+For document, please reference to [free5gc.org/guide/](https://free5gc.org/guide/).
+
+## Discussion
+
+For questions and support please use the [official forum](https://forum.free5gc.org). The issue list of this repo is exclusively for bug reports and feature requests.
+
+## Contributing
+
+We're welcome for contribution via [GitHub Pull Request](https://github.com/free5gc/free5gc/pulls).
+
+## Release Note
+
+Detailed changes for each release are documented in the release notes.Detailed changes for each release are documented in the [release notes](https://github.com/free5gc/free5gc/releases).
+
+## License
+
+free5GC is now under [Apache 2.0](https://github.com/free5gc/free5gc/blob/master/LICENSE.txt) license.
 
